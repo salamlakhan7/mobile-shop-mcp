@@ -1,0 +1,492 @@
+[
+  {
+    "sale_id": "S-0001",
+    "sku": "CBL-USBC-1M",
+    "quantity": 1,
+    "unit_price": 350,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0002",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0003",
+    "sku": "PWB-BAS-10K",
+    "quantity": 1,
+    "unit_price": 7500,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0004",
+    "sku": "CVR-VIVO-Y20",
+    "quantity": 2,
+    "unit_price": 450,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0005",
+    "sku": "GLS-INF-HOT11",
+    "quantity": 3,
+    "unit_price": 300,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0006",
+    "sku": "GLS-INF-HOT11",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0007",
+    "sku": "GLS-OPPO-A54",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0008",
+    "sku": "CBL-MICRO-1M",
+    "quantity": 2,
+    "unit_price": 250,
+    "date": "2026-12-06"
+  },
+  {
+    "sale_id": "S-0009",
+    "sku": "CVR-OPPO-A54",
+    "quantity": 3,
+    "unit_price": 450,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0010",
+    "sku": "CBL-LIGHT-1M",
+    "quantity": 1,
+    "unit_price": 900,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0011",
+    "sku": "PWB-GEN-10K",
+    "quantity": 1,
+    "unit_price": 2800,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0012",
+    "sku": "HFE-QCY-T13",
+    "quantity": 1,
+    "unit_price": 3200,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0013",
+    "sku": "CBL-USBC-1M",
+    "quantity": 3,
+    "unit_price": 350,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0014",
+    "sku": "GLS-OPPO-A54",
+    "quantity": 2,
+    "unit_price": 300,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0015",
+    "sku": "GLS-SAM-A12",
+    "quantity": 1,
+    "unit_price": 350,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0016",
+    "sku": "CBL-SAM-USBC",
+    "quantity": 1,
+    "unit_price": 700,
+    "date": "2026-12-07"
+  },
+  {
+    "sale_id": "S-0017",
+    "sku": "CVR-SAM-A12",
+    "quantity": 2,
+    "unit_price": 550,
+    "date": "2026-12-08"
+  },
+  {
+    "sale_id": "S-0018",
+    "sku": "CHG-OPPO-33W",
+    "quantity": 1,
+    "unit_price": 1500,
+    "date": "2026-12-08"
+  },
+  {
+    "sale_id": "S-0019",
+    "sku": "HFE-SAM-AKG",
+    "quantity": 1,
+    "unit_price": 800,
+    "date": "2026-12-08"
+  },
+  {
+    "sale_id": "S-0020",
+    "sku": "PWB-ANK-10K",
+    "quantity": 1,
+    "unit_price": 6500,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0021",
+    "sku": "HFE-OPPO-ENCO",
+    "quantity": 1,
+    "unit_price": 4500,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0022",
+    "sku": "CBL-SAM-USBC",
+    "quantity": 1,
+    "unit_price": 700,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0023",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0024",
+    "sku": "HFE-GEN-WIRED",
+    "quantity": 1,
+    "unit_price": 250,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0025",
+    "sku": "CBL-SAM-USBC",
+    "quantity": 2,
+    "unit_price": 700,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0026",
+    "sku": "CBL-USBC-1M",
+    "quantity": 2,
+    "unit_price": 350,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0027",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0028",
+    "sku": "PWB-GEN-10K",
+    "quantity": 1,
+    "unit_price": 2800,
+    "date": "2026-12-09"
+  },
+  {
+    "sale_id": "S-0029",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 2,
+    "unit_price": 300,
+    "date": "2026-12-10"
+  },
+  {
+    "sale_id": "S-0030",
+    "sku": "CHG-VIVO-18W",
+    "quantity": 1,
+    "unit_price": 1400,
+    "date": "2026-12-10"
+  },
+  {
+    "sale_id": "S-0031",
+    "sku": "CHG-ANK-20W",
+    "quantity": 1,
+    "unit_price": 2800,
+    "date": "2026-12-10"
+  },
+  {
+    "sale_id": "S-0032",
+    "sku": "GLS-INF-HOT11",
+    "quantity": 3,
+    "unit_price": 300,
+    "date": "2026-12-11"
+  },
+  {
+    "sale_id": "S-0033",
+    "sku": "CBL-USBC-1M",
+    "quantity": 3,
+    "unit_price": 350,
+    "date": "2026-12-11"
+  },
+  {
+    "sale_id": "S-0034",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-11"
+  },
+  {
+    "sale_id": "S-0035",
+    "sku": "PWB-GEN-20K",
+    "quantity": 1,
+    "unit_price": 4200,
+    "date": "2026-12-11"
+  },
+  {
+    "sale_id": "S-0036",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0037",
+    "sku": "GLS-INF-HOT11",
+    "quantity": 1,
+    "unit_price": 300,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0038",
+    "sku": "CBL-LIGHT-1M",
+    "quantity": 1,
+    "unit_price": 900,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0039",
+    "sku": "CBL-MICRO-1M",
+    "quantity": 1,
+    "unit_price": 250,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0040",
+    "sku": "CVR-SAM-A12",
+    "quantity": 1,
+    "unit_price": 550,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0041",
+    "sku": "CVR-OPPO-A54",
+    "quantity": 2,
+    "unit_price": 450,
+    "date": "2026-12-12"
+  },
+  {
+    "sale_id": "S-0042",
+    "sku": "PWB-ANK-10K",
+    "quantity": 1,
+    "unit_price": 6500,
+    "date": "2026-12-13"
+  },
+  {
+    "sale_id": "S-0043",
+    "sku": "CVR-INF-HOT11",
+    "quantity": 1,
+    "unit_price": 500,
+    "date": "2026-12-13"
+  },
+  {
+    "sale_id": "S-0044",
+    "sku": "CVR-SAM-A12",
+    "quantity": 1,
+    "unit_price": 550,
+    "date": "2026-12-13"
+  },
+  {
+    "sale_id": "S-0045",
+    "sku": "CBL-USBC-1M",
+    "quantity": 1,
+    "unit_price": 350,
+    "date": "2026-12-13"
+  },
+  {
+    "sale_id": "S-0046",
+    "sku": "CHG-SAM-25W",
+    "quantity": 1,
+    "unit_price": 1800,
+    "date": "2026-12-14"
+  },
+  {
+    "sale_id": "S-0047",
+    "sku": "PWB-GEN-5K",
+    "quantity": 1,
+    "unit_price": 1800,
+    "date": "2026-12-14"
+  },
+  {
+    "sale_id": "S-0048",
+    "sku": "PWB-BAS-10K",
+    "quantity": 1,
+    "unit_price": 7500,
+    "date": "2026-12-14"
+  },
+  {
+    "sale_id": "S-0049",
+    "sku": "CBL-USBC-1M",
+    "quantity": 2,
+    "unit_price": 350,
+    "date": "2026-12-14"
+  },
+  {
+    "sale_id": "S-0050",
+    "sku": "CVR-TEC-SPK8",
+    "quantity": 1,
+    "unit_price": 400,
+    "date": "2026-12-14"
+  },
+  {
+    "sale_id": "S-0051",
+    "sku": "CHG-GEN-2A",
+    "quantity": 2,
+    "unit_price": 450,
+    "date": "2026-12-15"
+  },
+  {
+    "sale_id": "S-0052",
+    "sku": "CHG-OPPO-33W",
+    "quantity": 1,
+    "unit_price": 1500,
+    "date": "2026-12-15"
+  },
+  {
+    "sale_id": "S-0053",
+    "sku": "CVR-VIVO-Y20",
+    "quantity": 2,
+    "unit_price": 450,
+    "date": "2026-12-15"
+  },
+  {
+    "sale_id": "S-0054",
+    "sku": "HFE-OPPO-ENCO",
+    "quantity": 1,
+    "unit_price": 4500,
+    "date": "2026-12-16"
+  },
+  {
+    "sale_id": "S-0055",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 2,
+    "unit_price": 300,
+    "date": "2026-12-16"
+  },
+  {
+    "sale_id": "S-0056",
+    "sku": "PWB-GEN-10K",
+    "quantity": 1,
+    "unit_price": 2800,
+    "date": "2026-12-16"
+  },
+  {
+    "sale_id": "S-0057",
+    "sku": "CBL-USBC-1M",
+    "quantity": 2,
+    "unit_price": 350,
+    "date": "2026-12-16"
+  },
+  {
+    "sale_id": "S-0058",
+    "sku": "PWB-GEN-20K",
+    "quantity": 1,
+    "unit_price": 4200,
+    "date": "2026-12-16"
+  },
+  {
+    "sale_id": "S-0059",
+    "sku": "CVR-INF-HOT11",
+    "quantity": 3,
+    "unit_price": 500,
+    "date": "2026-12-17"
+  },
+  {
+    "sale_id": "S-0060",
+    "sku": "CVR-INF-HOT11",
+    "quantity": 2,
+    "unit_price": 500,
+    "date": "2026-12-17"
+  },
+  {
+    "sale_id": "S-0061",
+    "sku": "CBL-USBC-1M",
+    "quantity": 1,
+    "unit_price": 350,
+    "date": "2026-12-17"
+  },
+  {
+    "sale_id": "S-0062",
+    "sku": "PWB-GEN-20K",
+    "quantity": 1,
+    "unit_price": 4200,
+    "date": "2026-12-17"
+  },
+  {
+    "sale_id": "S-0063",
+    "sku": "CHG-VIVO-18W",
+    "quantity": 1,
+    "unit_price": 1400,
+    "date": "2026-12-17"
+  },
+  {
+    "sale_id": "S-0064",
+    "sku": "CBL-SAM-USBC",
+    "quantity": 1,
+    "unit_price": 700,
+    "date": "2026-12-18"
+  },
+  {
+    "sale_id": "S-0065",
+    "sku": "CBL-USBC-1M",
+    "quantity": 1,
+    "unit_price": 350,
+    "date": "2026-12-18"
+  },
+  {
+    "sale_id": "S-0066",
+    "sku": "CBL-USBC-1M",
+    "quantity": 3,
+    "unit_price": 350,
+    "date": "2026-12-18"
+  },
+  {
+    "sale_id": "S-0067",
+    "sku": "CBL-MICRO-1M",
+    "quantity": 1,
+    "unit_price": 250,
+    "date": "2026-12-19"
+  },
+  {
+    "sale_id": "S-0068",
+    "sku": "GLS-VIVO-Y20",
+    "quantity": 2,
+    "unit_price": 300,
+    "date": "2026-12-19"
+  },
+  {
+    "sale_id": "S-0069",
+    "sku": "GLS-TEC-SPK8",
+    "quantity": 2,
+    "unit_price": 300,
+    "date": "2026-12-19"
+  },
+  {
+    "sale_id": "S-0070",
+    "sku": "CBL-USBC-2M",
+    "quantity": 1,
+    "unit_price": 500,
+    "date": "2026-12-19"
+  }
+]

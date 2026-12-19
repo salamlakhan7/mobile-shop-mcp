@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "CVR-VIVO-Y20",
+    "name": "Vivo Y20 Back Cover",
+    "category": "Mobile Covers",
+    "brand": "Vivo",
+    "compatible_model": "Vivo Y20",
+    "price": 450,
+    "stock": 14,
+    "reorder_level": 5
+  },
+  {
+    "sku": "CVR-INF-HOT11",
+    "name": "Infinix Hot 11 Back Cover",
+    "category": "Mobile Covers",
+    "brand": "Infinix",
+    "compatible_model": "Infinix Hot 11",
+    "price": 500,
+    "stock": 9,
+    "reorder_level": 5
+  },
+  {
+    "sku": "CVR-SAM-A12",
+    "name": "Samsung A12 Back Cover",
+    "category": "Mobile Covers",
+    "brand": "Samsung",
+    "compatible_model": "Samsung Galaxy A12",
+    "price": 550,
+    "stock": 3,
+    "reorder_level": 5
+  },
+  {
+    "sku": "CVR-OPPO-A54",
+    "name": "Oppo A54 Back Cover",
+    "category": "Mobile Covers",
+    "brand": "Oppo",
+    "compatible_model": "Oppo A54",
+    "price": 450,
+    "stock": 11,
+    "reorder_level": 5
+  },
+  {
+    "sku": "CVR-TEC-SPK8",
+    "name": "Tecno Spark 8 Back Cover",
+    "category": "Mobile Covers",
+    "brand": "Tecno",
+    "compatible_model": "Tecno Spark 8",
+    "price": 400,
+    "stock": 0,
+    "reorder_level": 5
+  },
+  {
+    "sku": "GLS-VIVO-Y20",
+    "name": "Vivo Y20 Tempered Glass",
+    "category": "Glass Protectors",
+    "brand": "Vivo",
+    "compatible_model": "Vivo Y20",
+    "price": 300,
+    "stock": 25,
+    "reorder_level": 10
+  },
+  {
+    "sku": "GLS-INF-HOT11",
+    "name": "Infinix Hot 11 Tempered Glass",
+    "category": "Glass Protectors",
+    "brand": "Infinix",
+    "compatible_model": "Infinix Hot 11",
+    "price": 300,
+    "stock": 18,
+    "reorder_level": 10
+  },
+  {
+    "sku": "GLS-SAM-A12",
+    "name": "Samsung A12 Tempered Glass",
+    "category": "Glass Protectors",
+    "brand": "Samsung",
+    "compatible_model": "Samsung Galaxy A12",
+    "price": 350,
+    "stock": 4,
+    "reorder_level": 10
+  },
+  {
+    "sku": "GLS-OPPO-A54",
+    "name": "Oppo A54 Tempered Glass",
+    "category": "Glass Protectors",
+    "brand": "Oppo",
+    "compatible_model": "Oppo A54",
+    "price": 300,
+    "stock": 20,
+    "reorder_level": 10
+  },
+  {
+    "sku": "GLS-TEC-SPK8",
+    "name": "Tecno Spark 8 Tempered Glass",
+    "category": "Glass Protectors",
+    "brand": "Tecno",
+    "compatible_model": "Tecno Spark 8",
+    "price": 300,
+    "stock": 16,
+    "reorder_level": 10
+  },
+  {
+    "sku": "CHG-SAM-25W",
+    "name": "Samsung 25W Fast Charger",
+    "category": "Chargers and Adapters",
+    "brand": "Samsung",
+    "compatible_model": "",
+    "price": 1800,
+    "stock": 7,
+    "reorder_level": 4
+  },
+  {
+    "sku": "CHG-OPPO-33W",
+    "name": "Oppo 33W Fast Charger",
+    "category": "Chargers and Adapters",
+    "brand": "Oppo",
+    "compatible_model": "",
+    "price": 1500,
+    "stock": 2,
+    "reorder_level": 4
+  },
+  {
+    "sku": "CHG-VIVO-18W",
+    "name": "Vivo 18W Fast Charger",
+    "category": "Chargers and Adapters",
+    "brand": "Vivo",
+    "compatible_model": "",
+    "price": 1400,
+    "stock": 8,
+    "reorder_level": 4
+  },
+  {
+    "sku": "CHG-ANK-20W",
+    "name": "Anker 20W Type-C Charger",
+    "category": "Chargers and Adapters",
+    "brand": "Anker",
+    "compatible_model": "",
+    "price": 2800,
+    "stock": 5,
+    "reorder_level": 3
+  },
+  {
+    "sku": "CHG-GEN-2A",
+    "name": "Universal 2A Wall Adapter",
+    "category": "Chargers and Adapters",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 450,
+    "stock": 20,
+    "reorder_level": 8
+  },
+  {
+    "sku": "CBL-USBC-1M",
+    "name": "Type-C Cable 1m",
+    "category": "Cables",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 350,
+    "stock": 30,
+    "reorder_level": 10
+  },
+  {
+    "sku": "CBL-USBC-2M",
+    "name": "Type-C Cable 2m",
+    "category": "Cables",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 500,
+    "stock": 12,
+    "reorder_level": 6
+  },
+  {
+    "sku": "CBL-MICRO-1M",
+    "name": "Micro USB Cable 1m",
+    "category": "Cables",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 250,
+    "stock": 22,
+    "reorder_level": 8
+  },
+  {
+    "sku": "CBL-LIGHT-1M",
+    "name": "Lightning Cable 1m",
+    "category": "Cables",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 900,
+    "stock": 1,
+    "reorder_level": 4
+  },
+  {
+    "sku": "CBL-SAM-USBC",
+    "name": "Samsung Original Type-C Cable",
+    "category": "Cables",
+    "brand": "Samsung",
+    "compatible_model": "",
+    "price": 700,
+    "stock": 9,
+    "reorder_level": 4
+  },
+  {
+    "sku": "HFE-SAM-AKG",
+    "name": "Samsung AKG Handsfree",
+    "category": "Handsfree and Earbuds",
+    "brand": "Samsung",
+    "compatible_model": "",
+    "price": 800,
+    "stock": 6,
+    "reorder_level": 4
+  },
+  {
+    "sku": "HFE-OPPO-ENCO",
+    "name": "Oppo Enco Buds2 Earbuds",
+    "category": "Handsfree and Earbuds",
+    "brand": "Oppo",
+    "compatible_model": "",
+    "price": 4500,
+    "stock": 0,
+    "reorder_level": 3
+  },
+  {
+    "sku": "HFE-QCY-T13",
+    "name": "QCY T13 Wireless Earbuds",
+    "category": "Handsfree and Earbuds",
+    "brand": "QCY",
+    "compatible_model": "",
+    "price": 3200,
+    "stock": 6,
+    "reorder_level": 3
+  },
+  {
+    "sku": "HFE-GEN-WIRED",
+    "name": "Generic Wired Handsfree",
+    "category": "Handsfree and Earbuds",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 250,
+    "stock": 40,
+    "reorder_level": 15
+  },
+  {
+    "sku": "HFE-REDMI-BUDS4",
+    "name": "Redmi Buds 4 Active Earbuds",
+    "category": "Handsfree and Earbuds",
+    "brand": "Xiaomi",
+    "compatible_model": "",
+    "price": 4200,
+    "stock": 5,
+    "reorder_level": 3
+  },
+  {
+    "sku": "PWB-ANK-10K",
+    "name": "Anker 10000mAh Power Bank",
+    "category": "Power Banks",
+    "brand": "Anker",
+    "compatible_model": "",
+    "price": 6500,
+    "stock": 4,
+    "reorder_level": 3
+  },
+  {
+    "sku": "PWB-GEN-10K",
+    "name": "Generic 10000mAh Power Bank",
+    "category": "Power Banks",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 2800,
+    "stock": 10,
+    "reorder_level": 4
+  },
+  {
+    "sku": "PWB-GEN-20K",
+    "name": "Generic 20000mAh Power Bank",
+    "category": "Power Banks",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 4200,
+    "stock": 6,
+    "reorder_level": 3
+  },
+  {
+    "sku": "PWB-BAS-10K",
+    "name": "Baseus Bipow 10000mAh Power Bank",
+    "category": "Power Banks",
+    "brand": "Baseus",
+    "compatible_model": "",
+    "price": 7500,
+    "stock": 5,
+    "reorder_level": 3
+  },
+  {
+    "sku": "PWB-GEN-5K",
+    "name": "Generic 5000mAh Power Bank",
+    "category": "Power Banks",
+    "brand": "Generic",
+    "compatible_model": "",
+    "price": 1800,
+    "stock": 3,
+    "reorder_level": 4
+  }
+]

@@ -181,6 +181,22 @@ mobile-shop-mcp/
 - There is no cost price, so no profit figures yet.
 - It runs locally over stdio. A hosted version would need authentication.
 
+## Demo screenshots
+
+| | |
+|---|---|
+| **Five tools in the MCP Inspector** | ![tools](docs/screenshots/1-inspector-tools.png) |
+| **Low-stock report** | ![low stock](docs/screenshots/2-low-stock.png) |
+| **One product by SKU** | ![product details](docs/screenshots/6-product-details.png) |
+| **Clear error for an unknown product** | ![error](docs/screenshots/3-error-handling.png) |
+| **49 tests passing** | ![tests](docs/screenshots/4-tests-passing.png) |
+| **Connected to Gemini CLI** | ![gemini](docs/screenshots/5-gemini-connected.png) |
+| **Search by words ("vivo" finds 3 products)** | ![search products](docs/screenshots/6-search-products.png) |
+
+## Technical decisions
+
+See [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md) for why the project is built this way.
+
 ## AI tools disclosure
 
 The assessment allows AI development tools if their use is disclosed. This is how they were used here:

@@ -204,7 +204,7 @@ def sales_summary(days: int = 7) -> dict:
         "total_revenue_rs": sum(r["revenue"] for r in per_sku.values()),
         "top_by_units": top("units"),
         "top_by_revenue": top("revenue"),
-        "not_sold": [
+        "no_sales_in_period": [
             {"sku": p["sku"], "name": p["name"]}
             for p in products.values()
             if p["sku"] not in per_sku
